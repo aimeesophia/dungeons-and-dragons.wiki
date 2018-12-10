@@ -5,6 +5,7 @@
 * Regular breaks.
 * Define acceptance criteria.
 * Deployment.
+* TDD.
 
 # Daily Schedule
 
